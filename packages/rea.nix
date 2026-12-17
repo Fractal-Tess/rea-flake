@@ -12,15 +12,15 @@
 
 buildNpmPackage (finalAttrs: {
   pname = "rea";
-  version = "7.1.0";
+  version = "7.2.0";
 
   src = fetchurl {
     url = "https://registry.npmjs.org/rea-agents/-/rea-agents-${finalAttrs.version}.tgz";
-    hash = "sha256-pd8XwAf9aoUHKjaMm5RPV2mRhZCc3u5pDQuidMvr9Dk=";
+    hash = "sha256-HEnqLfIYeh3LgK3UonHMmBKT2cuZGEEo3OiWB5V9k/g=";
   };
 
   nodejs = nodejs_24;
-  npmDepsHash = "sha256-Xf/zcgWQ94bED6b93nqf07Q2fN3z6wRrmk8KMOeFUfo=";
+  npmDepsHash = "sha256-GrrAY4+1SClllsMRPkMR7PJopMKADHxD7+WU2VDbMLY=";
 
   nativeBuildInputs = [ makeWrapper ];
 
